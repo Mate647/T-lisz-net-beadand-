@@ -1,0 +1,83 @@
+body{
+    width: 950px;
+    margin: 0 auto;
+    color: black;
+    background-color: beige;
+}
+
+main{
+    width: 850px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+    'he'
+    'na'
+    'se'
+    'fo'
+    ;
+}
+
+header{
+    grid-area: he;
+    background-color: red;
+    text-align: center;
+}
+
+nav{
+    grid-area: na;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-areas: 
+    'a b'
+    ;
+    background-color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+section{
+    grid-area: se;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: 
+    'as ar'
+    ;
+}
+
+footer{
+    grid-area: fo;
+    background-color: beige;
+    padding: 10px;
+    text-align: center;
+    color: black;
+}
+
+.a{
+    grid-area: a;
+}
+
+.b{
+    grid-area: b;
+}
+
+
+aside{
+    grid-area: as;
+    background-color: green;
+}
+
+article{
+    grid-area: ar;
+    font-size: 18px;
+    background-color: green;
+    color: white;
+}
+
+#kepp{
+    width: 200px;
+}
+
+#kep2{
+    width: 300px;
+}
